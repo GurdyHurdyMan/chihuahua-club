@@ -46,6 +46,7 @@ $('#shuffle').addEventListener('click', () => {
 });
 
 // specimen
+const PRICES = { Pink: ['218', '£2.18'], Black: ['221', '£2.21'], Brown: ['224', '£2.24'], White: ['228', '£2.28'] };
 const specimens = {
   Pink: ['pink', 'Pink plush chihuahua with a white mohawk, white ear tufts and dangling tongue, on a white background', 'Factory default. Arrives already surprised.'],
   White: ['white', 'Very pale blue-white plush chihuahua on a white clip, held over a road by a hand with long yellow nails', 'Looks faintly blue out of doors. We have not asked why.'],
@@ -59,6 +60,7 @@ swatches.forEach((button) => button.addEventListener('click', () => {
   Object.assign($('#specimen-photo'), { src: `img/${file}.jpg`, alt });
   $('#specimen-colour').textContent = colour;
   $('#specimen-caption').textContent = caption;
+  $('#specimen-price').textContent = PRICES[colour][1] + ' incl. VAT';
 }));
 
 // certificate
@@ -67,7 +69,10 @@ function update() {
   const name = $('#cert-name-input').value.trim() || 'Kevin';
   const serial = name.toUpperCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'KEVIN';
   $('#cert-name').textContent = name;
-  $('#cert-colour').textContent = form.elements['cert-colour'].value;
+  const colour = form.elements['cert-colour'].value;
+  $('#cert-colour').textContent = colour;
+  $('#cert-price').textContent = PRICES[colour][1];
+  $('#cert-num').textContent = PRICES[colour][0];
   $('#cert-serial').textContent = serial;
   cert.classList.remove('is-stamped');
   $('#stamp-status').textContent = '';

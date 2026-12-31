@@ -90,7 +90,8 @@ h1 em { color: var(--pink); letter-spacing: -.04em; }
 .numbers .n1 { font-size: clamp(6.5rem, 17vw, 17rem); }
 .numbers .n2 { font-size: clamp(4rem, 9vw, 9rem); }
 .numbers .n3 { font-size: clamp(5rem, 12vw, 12rem); }
-.numbers .n4 { font-size: clamp(3.5rem, 7vw, 7rem); }
+.numbers .n4 { font-size: clamp(2.4rem, 3.6vw, 3.8rem); }
+@media (min-width: 600px) and (max-width: 1099px) { .numbers { display: grid; grid-template-columns: 1fr 1fr; align-items: end; } }
 
 .wall { padding: 80px var(--pad); }
 .wall-head { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px 32px; margin-bottom: 48px; }
@@ -186,6 +187,7 @@ h1 em { color: var(--pink); letter-spacing: -.04em; }
 .label dl div { display: grid; grid-template-columns: 9.5em 1fr; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--ink); font-size: .8rem; }
 .label dt { text-transform: uppercase; font-weight: 700; font-size: .75rem; line-height: 1.8; }
 .label .btn { width: 100%; margin-top: 20px; }
+.label .note { margin-top: 14px; }
 @media (min-width: 900px) {
   .exhibit { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: start; }
   .plinth { grid-area: 1 / 1 / auto / 9; max-width: 860px; }
