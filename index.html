@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 99p Chihuahua Club</title>
+<meta name="description" content="A fan club for one £0.99 plush chihuahua keychain: the wall of reviews, the specimen card and a certificate of adoption. Concept demo.">
+<meta name="theme-color" content="#F6F1E6">
+<link rel="canonical" href="https://gurdyhurdyman.github.io/chihuahua-club/">
+<meta property="og:title" content="The 99p Chihuahua Club">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gurdyhurdyman.github.io/chihuahua-club/">
+<meta property="og:image" content="https://gurdyhurdyman.github.io/chihuahua-club/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FF4FA0'/%3E%3Cpath d='M6 8l20 14h12L58 8l-6 30c-3 12-10 18-20 18S15 50 12 38z' fill='%23111'/%3E%3Ccircle cx='22' cy='33' r='8' fill='%23fff'/%3E%3Ccircle cx='42' cy='33' r='8' fill='%23fff'/%3E%3Ccircle cx='23' cy='34' r='3.5'/%3E%3Ccircle cx='41' cy='34' r='3.5'/%3E%3Cpath d='M28 46h8v10q-4 5-8 0z' fill='%23D7FF3F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Serif+Display:ital@1&family=Space+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="styles.css?v=1">
+<script src="app.js?v=1" defer></script>
+</head>
+<body>
+<header class="hud">
+  <a class="plate" href="#top">The 99p Chihuahua Club</a>
+  <button type="button" class="plate" id="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<dialog id="menu" aria-label="Menu">
+  <button type="button" class="plate" id="menu-close" autofocus>Close</button>
+  <nav>
+    <a href="#wall"><small>01</small>The wall</a>
+    <a href="#specimen"><small>02</small>The specimen</a>
+    <a href="#adopt"><small>03</small>Adopt</a>
+  </nav>
+</dialog>
+
+<main id="top">
+  <section class="hero">
+    <div class="stage">
+      <div class="crop-letters" aria-hidden="true"><img src="img/hero.jpg" width="1600" height="895" alt=""></div>
+      <div class="crop-dog"><img src="img/hero.jpg" width="1600" height="895" alt="Hand-lettered word Chihuahua above two grey plush chihuahuas with huge googly eyes: a small one, and a big one with its tongue hanging out"></div>
+      <p class="sticker">4.8★ · 433 reviews</p>
+    </div>
+    <h1><span class="h-weird">Weird</span> <span class="h-cute">&amp;&nbsp;<em>cute</em>.</span></h1>
+    <div class="hero-foot">
+      <p class="tag">Specimen № 00099 · AliExpress, £0.99</p>
+      <a class="btn" href="https://a.aliexpress.com/_bMJC2qEo" target="_blank" rel="noopener">Adopt for £0.99 →</a>
+    </div>
+  </section>
+
+  <div class="ticker">
+    <div><p>£0.99 · ★ 4.8 FROM 433 REVIEWS · 4,000+ SOLD · 0.05 KG OF PURE DERP · FREE SHIPPING OVER £8 · PINK / WHITE / BROWN / BLACK · WE ARE NORMAL ABOUT IT · </p><p aria-hidden="true">£0.99 · ★ 4.8 FROM 433 REVIEWS · 4,000+ SOLD · 0.05 KG OF PURE DERP · FREE SHIPPING OVER £8 · PINK / WHITE / BROWN / BLACK · WE ARE NORMAL ABOUT IT · </p></div>
+  </div>
+
+  <section class="statement">
+    <h2>It costs 99p.<br>It has <em>seen</em> things.</h2>
+    <p>A plush keychain with the eyes of someone who has read the group chat. It hangs from bags. It does not explain itself. We have formed a club.</p>
+    <dl class="numbers">
+      <div><dt>average rating, out of 5</dt><dd class="n1">4.8</dd></div>
+      <div><dt>reviews</dt><dd class="n2">433</dd></div>
+      <div><dt>sold</dt><dd class="n3">4,000+</dd></div>
+      <div><dt>per dog, VAT included</dt><dd class="n4">£0.99</dd></div>
+    </dl>
+  </section>
+
+  <section class="wall" id="wall" tabindex="-1">
+    <div class="wall-head">
+      <h2>The Wall of <em>Derp</em></h2>
+      <p class="note">Exhibits submitted by verified buyers. Spelling preserved for science.</p>
+      <button type="button" class="btn" id="shuffle">Shuffle the wall</button>
+      <p class="note" id="shuffle-status" role="status"></p>
+    </div>
+    <div id="wall-grid">
+      <figure class="wall-item photo s4 ">
+        <span class="fig">fig. 03</span>
+        <img src="img/review-03.jpg" width="585" height="780" loading="lazy" class="r3" alt="Cream-pink plush chihuahua with white tufts and dangling tongue, lying on a dusty-rose fleece blanket">
+        <figcaption><blockquote>It was a free gift, the keychain is very cool, I've already hung it on my bag.)</blockquote><p class="meta"><i class="dot pink"></i>Pink · <time>22 Sep 2026</time> · verified purchase · AliExpress Shopper</p></figcaption>
+      </figure>
+      <figure class="wall-item pull s6 p-pink">
+        <blockquote>It's amazing how ugly it is 🤩🤩🤩 My friend really loved it and it's of excellent quality 👍🏻</blockquote>
+        <figcaption><p class="meta"><i class="dot pink"></i>Pink · <time>07 May 2026</time> · verified purchase · AliExpress Shopper</p></figcaption>
+      </figure>
+      <figure class="wall-item photo s3 tall">
+        <span class="fig">fig. 02</span>
+        <img src="img/review-02.jpg" width="335" height="780" loading="lazy" class="r2" alt="A pink plush chihuahua and a brown one with yellow hand-sign hands, side by side against a white wall">
+        <figcaption><blockquote>The one i received is chubbier than the one in the photo but that makes it so much cuter to me, i love it a lot! the hands are glued on but that's not an issue for me.</blockquote><p class="meta"><i class="dot brown"></i>Brown · <time>14 Dec 2026</time> · verified purchase · AliExpress Shopper</p></figcaption>
+      </figure>
+      <figure class="wall-item photo s5 ">
+        <span class="fig">fig. 07</span>
+        <img src="img/review-07.jpg" width="585" height="780" loading="lazy" class="r7" alt="Plush chihuahua held in a hand with rings, glowing purple under coloured room lights in front of bookshelves">
+        <figcaption><blockquote>Super cute, silly and goofy. it is even a keychain. it’s a nice size and my sister loves it, so i’d say it’s worth it!</blockquote><p class="meta"><i class="dot pink"></i>Pink · <time>19 Aug 2026</time> · verified purchase · AliExpress Shopper</p></figcaption>
+      </figure>
+      <figure class="wall-item photo s4 ">
+        <span class="fig">fig. 01</span>
+        <img src="img/review-01.jpg" width="375" height="500" loading="lazy" class="r1" alt="Pale pink plush chihuahua with wild white hair tufts, sitting on a red-and-white fern-print cushion">
+        <figcaption><blockquote>I have no complaints. the keychain is very cute. the plush is soft, although the hair is a bit more rough. will make an amazing gift.</blockquote><p class="meta"><i class="dot pink"></i>Pink · <time>22 Dec 2026</time> · verified purchase · AliExpress Shopper</p></figcaption>
+      </figure>
+      <figure class="wall-item photo s3 tall">
+        <span class="fig">fig. 04</span>
+        <img src="img/review-04.jpg" width="335" height="780" loading="lazy" class="r4" alt="A pink plush chihuahua and a brown one with yellow hands and pink tongue, standing side by side">
+        <figcaption><blockquote>It's so cute and derpy! i love how mines has it's tongue sticking up like when stitch licked his nose. there are two small threads sticking out but that's not really a problem for me.</blockquote><p class="meta"><i class="dot pink"></i>Pink · <time>14 Dec 2026</time> · verified purchase · AliExpress Shopper</p></figcaption>
+      </figure>
+      <figure class="wall-item photo s4 ">
+        <span class="fig">fig. 11</span>
+        <img src="img/review-11.jpg" width="383" height="510" loading="lazy" class="r11" alt="A hand cradling the pale plush chihuahua with upright white tuft, at night on a pink striped blanket">
+        <figcaption><blockquote>Ugliest thing ever 😆 my teenage son will love it</blockquote><p class="meta"><i class="dot pink"></i>Pink · <time>01 Dec 2026</time> · verified purchase · AliExpress Shopper</p></figcaption>
+      </figure>
+      <figure class="wall-item pull s5 p-lime">
+        <blockquote>The product arrived in good condition, it doesn't look like the image as it has two tongues, but it doesn't affect anything, it's beautiful.</blockquote>
+        <figcaption><p class="meta"><i class="dot black"></i>Black · <time>13 Mar 2026</time> · verified purchase · AliExpress Shopper</p></figcaption>
+      </figure>
+      <figure class="wall-item photo s4 ">
+        <span class="fig">fig. 05</span>
+        <img src="img/review-05.jpg" width="384" height="510" loading="lazy" class="r5" alt="A hand holding a pink plush chihuahua with messy white hair upright on a white office table">
+        <figcaption><blockquote>Good product. hilarious little doggy. small as a keychain. it's ok for the price. the little hair part is not as good as in the picture.</blockquote><p class="meta"><i class="dot pink"></i>Pink · <time>28 Nov 2026</time> · verified purchase · AliExpress Shopper</p></figcaption>
+      </figure>
+      <figure class="wall-item photo s3 ">
+        <span class="fig">fig. 06</span>
+        <img src="img/review-06.jpg" width="384" height="510" loading="lazy" class="r6" alt="Back view of the pink plush chihuahua, held up by its keychain loop over a white table">
+        <figcaption><p class="more">photo 2 of 2</p><p class="meta"><i class="dot pink"></i>Pink · <time>28 Nov 2026</time> · verified purchase · AliExpress Shopper</p></figcaption>
+      </figure>
+      <figure class="wall-item photo s3 tall">
+        <span class="fig">fig. 10</span>
+        <img src="img/review-10.jpg" width="359" height="780" loading="lazy" class="r10" alt="Pale plush chihuahua with a pink clip loop and spiky white tufts on teal fabric">
+        <figcaption><blockquote>Very cool. Funny chihuahua. I'll hang it on my car mirror 😜</blockquote><p class="meta"><i class="dot pink"></i>Pink · <time>04 Feb 2026</time> · verified purchase · AliExpress Shopper</p></figcaption>
+      </figure>
+      <figure class="wall-item photo s4 ">
+        <span class="fig">fig. 08</span>
+        <img src="img/review-08.jpg" width="585" height="780" loading="lazy" class="r8" alt="A hand holding the pink plush chihuahua up in front of a curtained window, headphones hanging beside it">
+        <figcaption><blockquote>The shipping takes forever, but i recommend getting it, but it does not come with a little cove. you will need one if you want to brush the hair.</blockquote><p class="meta"><i class="dot pink"></i>Pink · <time>16 Dec 2026</time> · verified purchase · AliExpress Shopper</p></figcaption>
+      </figure>
+      <figure class="wall-item pull s4 p-ink">
+        <blockquote>So cute lol gave it to my mom cuz she might not ever get a real teacup chihuahua 😭</blockquote>
+        <figcaption><p class="meta"><i class="dot pink"></i>Pink · <time>12 Oct 2026</time> · verified purchase · AliExpress Shopper</p></figcaption>
+      </figure>
+      <figure class="wall-item photo s3 ">
+        <span class="fig">fig. 09</span>
+        <img src="img/review-09.jpg" width="585" height="780" loading="lazy" class="r9" alt="Close, dim shot of the pink plush chihuahua held by a hand against net curtains">
+        <figcaption><p class="more">photo 2 of 2</p><p class="meta"><i class="dot pink"></i>Pink · <time>16 Dec 2026</time> · verified purchase · AliExpress Shopper</p></figcaption>
+      </figure>
+    </div>
+    <div class="guestbook">
+      <h3>More from the guestbook</h3>
+      <ul>
+        <li><blockquote>Looks jusf like the photo, maybe even better, very funny. i love it!</blockquote><p class="meta"><i class="dot pink"></i>Pink · <time>02 Oct 2026</time> · verified purchase · AliExpress Shopper</p></li>
+        <li><blockquote>It’s so cute i put lashes on mine you should try</blockquote><p class="meta"><i class="dot pink"></i>Pink · <time>19 Nov 2026</time> · verified purchase · AliExpress Shopper</p></li>
+        <li><blockquote>Awsome little ugly chiwawa , boulot one for someone chrismast socs filles, will be a blast</blockquote><p class="meta"><i class="dot pink"></i>Pink · <time>19 Sep 2026</time> · verified purchase · AliExpress Shopper</p></li>
+        <li><blockquote>Love the appearance just as shown and perfect fun gift to give</blockquote><p class="meta"><i class="dot brown"></i>Brown · <time>24 Dec 2026</time> · verified purchase · AliExpress Shopper</p></li>
+        <li><blockquote>I recommend the seller, everything arrived in perfect condition, you can buy without fear.</blockquote><p class="meta"><i class="dot brown"></i>Brown · <time>19 Nov 2026</time> · verified purchase · AliExpress Shopper</p></li>
+        <li><blockquote>It's so cute that my younger sister even kisses this doll and takes it to school with her.</blockquote><p class="meta"><i class="dot pink"></i>Pink · <time>12 Mar 2026</time> · verified purchase · AliExpress Shopper</p></li>
+        <li><blockquote>Looks very funny. Now hanging on my friend's handbag 😂👍🏻</blockquote><p class="meta"><i class="dot pink"></i>Pink · <time>04 Mar 2026</time> · verified purchase · AliExpress Shopper</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="band-photo"><img src="img/wild-road.jpg" width="820" height="820" loading="lazy" alt="Pink plush chihuahua with long white hair and a dangling tongue, held up by a hand above a road"></div>
+    <h2><span class="strip a">Owner reports:</span> <span class="strip b">&lsquo;uglier than</span> <span class="strip c"><em>expected.</em>&rsquo;</span></h2>
+    <p class="strip d">They meant it kindly.</p>
+    <img class="insert i1" src="img/wild-desk.jpg" width="820" height="820" loading="lazy" alt="Pink plush chihuahua with very long white hair, held up over a desk">
+    <img class="insert i2" src="img/wild-shelf.jpg" width="820" height="820" loading="lazy" alt="Grey plush chihuahua held in a hand against a pale wood panel">
+  </section>
+
+  <section class="specimen" id="specimen" tabindex="-1">
+    <h2>The <em>Specimen</em></h2>
+    <div class="exhibit">
+      <div class="plinth">
+        <img id="specimen-photo" src="img/pink.jpg" width="820" height="820" loading="lazy" alt="Pink plush chihuahua with a white mohawk, white ear tufts and dangling tongue, on a white background">
+        <div class="swatches" role="group" aria-label="Choose a colour"><button type="button" class="swatch" data-colour="Pink" aria-pressed="true"><i class="dot pink"></i>Pink</button><button type="button" class="swatch" data-colour="White" aria-pressed="false"><i class="dot white"></i>White</button><button type="button" class="swatch" data-colour="Brown" aria-pressed="false"><i class="dot brown"></i>Brown</button><button type="button" class="swatch" data-colour="Black" aria-pressed="false"><i class="dot black"></i>Black</button></div>
+        <p class="colour-name" id="specimen-colour" aria-live="polite">Pink</p>
+        <p class="caption" id="specimen-caption">Factory default. Arrives already surprised.</p>
+      </div>
+      <div class="label">
+        <p class="label-top">Specimen № 00099<br><em>Chihuahua pluchiensis</em> (we made that up)</p>
+        <dl>
+          <div><dt>Price</dt><dd>£0.99 incl. VAT</dd></div>
+          <div><dt>Rating</dt><dd>4.8 (433 reviews)</dd></div>
+          <div><dt>Sold</dt><dd>4,000+ sold</dd></div>
+          <div><dt>Colours</dt><dd>Pink, White, Brown, Black</dd></div>
+          <div><dt>Material</dt><dd>Plush</dd></div>
+          <div><dt>Item type</dt><dd>Key chain / bag charm</dd></div>
+          <div><dt>Package</dt><dd>10 × 10 × 10 cm</dd></div>
+          <div><dt>Weight</dt><dd>50 g</dd></div>
+          <div><dt>Sold by</dt><dd>Shaking Grocery Store (93.8% positive · 9,248 followers)</dd></div>
+          <div><dt>Returns</dt><dd>Free returns, 90 days</dd></div>
+          <div><dt>Listing checked</dt><dd>31 Dec 2026</dd></div>
+        </dl>
+        <a class="btn" href="https://a.aliexpress.com/_bMJC2qEo" target="_blank" rel="noopener">See it on AliExpress →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="adopt" id="adopt" tabindex="-1">
+    <h2>Adopt <em>one</em></h2>
+    <form id="cert-form">
+      <label class="name">Name your chihuahua<input id="cert-name-input" value="Kevin" maxlength="24" autocomplete="off"></label>
+      <fieldset><legend>Colour</legend><label class="chip"><input type="radio" name="cert-colour" value="Pink" checked><span><i class="dot pink"></i>Pink</span></label><label class="chip"><input type="radio" name="cert-colour" value="White"><span><i class="dot white"></i>White</span></label><label class="chip"><input type="radio" name="cert-colour" value="Brown"><span><i class="dot brown"></i>Brown</span></label><label class="chip"><input type="radio" name="cert-colour" value="Black"><span><i class="dot black"></i>Black</span></label></fieldset>
+      <button type="button" class="btn alt" id="stamp">Stamp it</button>
+    </form>
+    <div id="certificate">
+      <h3>Certificate of <em>Adoption</em></h3>
+      <p>This certifies that</p>
+      <p class="who"><span id="cert-name">Kevin</span></p>
+      <p>(<span id="cert-colour">Pink</span>)</p>
+      <p>was adopted from AliExpress for £0.99, and is to be carried on a bag with dignity, or without.</p>
+      <p class="serial">Serial № 00099-<span id="cert-serial">KEVIN</span></p>
+      <p class="small">Not a real certificate. No dog, breeder or authority was consulted.</p>
+      <p class="mark" aria-hidden="true">APPROVED<small>by nobody official</small></p>
+    </div>
+    <p class="sr" role="status" id="stamp-status"></p>
+    <div class="adopt-cta">
+      <a class="btn big" href="https://a.aliexpress.com/_bMJC2qEo" target="_blank" rel="noopener">Take me to AliExpress — £0.99 →</a>
+      <p class="note">In the box: 1 × chihuahua. 0 × comb — buyers report you will need one.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="foot-word">99p<em>.</em></p>
+  <p>Listing checked 31 Dec 2026 — prices and delivery change</p>
+  <p>Concept demo — not affiliated with AliExpress or the seller</p>
+  <p><a href="https://a.aliexpress.com/_bMJC2qEo" target="_blank" rel="noopener">The listing on AliExpress</a></p>
+  <p><a class="credit" href="https://fenland-designs.co.uk" target="_blank" rel="noopener">Concept demo · Made by Fenland Designs</a></p>
+</footer>
+</body>
+</html>
