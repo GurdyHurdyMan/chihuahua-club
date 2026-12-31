@@ -25,14 +25,20 @@ $$('.wall-item').forEach((item) => sizer.observe(item));
 
 let shuffles = 0;
 $('#shuffle').addEventListener('click', () => {
-  const before = [...grid.children], items = [...before];
-  do {
+  // try many random orders and keep the shortest (best packed); the first card always changes, so the move is visible
+  const before = [...grid.children];
+  let best, height = Infinity;
+  for (let tries = 0; tries < 60; tries++) {
+    const items = [...before];
     for (let i = items.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [items[i], items[j]] = [items[j], items[i]];
     }
-  } while (items.every((el, i) => el === before[i]));
-  grid.append(...items);
+    if (items[0] === before[0]) continue;
+    grid.append(...items);
+    if (grid.offsetHeight < height) [best, height] = [items, grid.offsetHeight];
+  }
+  grid.append(...best);
   grid.classList.remove('wobble');
   void grid.offsetWidth; // restart the animation
   grid.classList.add('wobble');
